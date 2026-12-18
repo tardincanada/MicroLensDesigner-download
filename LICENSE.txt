@@ -1,0 +1,35 @@
+﻿Micro Lens Designer - Free Software Licence (freeware)
+Copyright (c) 2026 Edmond Dantès. All rights reserved.
+
+1. Permission to use
+   You may download, install and use Micro Lens Designer free of charge, for
+   personal or professional purposes, on any number of computers.
+
+2. Redistribution
+   You may share the original, unmodified installer, free of charge, as long as
+   this licence goes with it. You may not sell the program or charge for it.
+
+3. Restrictions
+   You may not modify, decompile, disassemble or otherwise reverse engineer the
+   program, nor distribute modified copies of it, except where the law or the
+   licence of a third-party component (see section 5) expressly allows it.
+
+4. Ownership
+   The program is licensed, not sold. All rights not granted here are reserved
+   by the author.
+
+5. Third-party components
+   - Qt 6 (https://www.qt.io) is used under the GNU Lesser General Public
+     Licence version 3 (https://www.gnu.org/licenses/lgpl-3.0.html), as
+     dynamic libraries (Qt6*.dll). You may replace those libraries with other
+     compatible versions, and the restrictions in section 3 do not apply to
+     the extent the LGPL requires (modifying the Qt libraries for your own use
+     and reverse engineering to debug such modifications).
+   - Monocypher (BSD-2-Clause or CC0) and Clipper2 (Boost Software Licence),
+     built into the program. Their licences are in the "licenses" folder.
+   - MinGW-w64 / GCC runtime libraries (GCC Runtime Library Exception).
+
+6. No warranty
+   THE PROGRAM IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY ARISING FROM THE USE OF THE PROGRAM.
