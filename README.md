@@ -6,7 +6,7 @@ Free Windows program for designing micro-lens arrays and the micro-images printe
 
 Get the latest installer from the **[Releases](../../releases/latest)** page: `MicroLensDesigner-<version>-setup.exe`.
 
-The program is available in 16 languages (Preferences > Language).
+The program is available in 18 languages (Preferences > Language).
 
 Requirements: Windows 10 or 11, 64-bit.
 
